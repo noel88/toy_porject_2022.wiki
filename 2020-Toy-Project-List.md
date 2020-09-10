@@ -1,6 +1,4 @@
 
-## 2020년 Toy Project List
-
 ### 1. 목표
    + React-native를 간단히 가지고 놀 수 있는 정도로 skill up을 목적으로 한다
    + 앱 배포를 경험한다
